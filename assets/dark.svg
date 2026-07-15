@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="610" viewBox="0 0 1180 610" role="img" aria-label="Shreyas Poojari developer profile">
+<defs>
+  <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0" stop-color="#7C3AED"><animate attributeName="stop-color" values="#7C3AED;#22D3EE;#7C3AED" dur="7s" repeatCount="indefinite"/></stop>
+    <stop offset=".5" stop-color="#22D3EE"><animate attributeName="stop-color" values="#22D3EE;#10B981;#22D3EE" dur="7s" repeatCount="indefinite"/></stop>
+    <stop offset="1" stop-color="#10B981"><animate attributeName="stop-color" values="#10B981;#7C3AED;#10B981" dur="7s" repeatCount="indefinite"/></stop>
+  </linearGradient>
+  <linearGradient id="pill"><stop stop-color="#7C3AED"/><stop offset="1" stop-color="#22D3EE"/></linearGradient>
+  <radialGradient id="g1"><stop stop-color="#7C3AED" stop-opacity=".18"/><stop offset="1" stop-color="#7C3AED" stop-opacity="0"/></radialGradient>
+  <radialGradient id="g2"><stop stop-color="#22D3EE" stop-opacity=".16"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></radialGradient>
+  <linearGradient id="glass" x1="0" x2="1"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".18"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <filter id="blur"><feGaussianBlur stdDeviation="24"/></filter>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <clipPath id="clip"><rect width="1180" height="610" rx="30"/></clipPath>
+  <style>
+    .ui{font-family:Inter,Segoe UI,Arial,sans-serif;fill:#F8FAFC}
+    .muted{font-family:Inter,Segoe UI,Arial,sans-serif;fill:#94A3B8}
+    .ascii{font-family:"Courier New",monospace;font-size:18px;font-weight:700;fill:url(#accent);filter:url(#glow);white-space:pre}
+    .pillText{font-family:Inter,Segoe UI,Arial,sans-serif;font-size:13px;font-weight:650;fill:#F8FAFC}
+    .pill{transform-box:fill-box;transform-origin:center}
+    .pill:hover{transform:scale(1.05)}
+  </style>
+</defs>
+<g clip-path="url(#clip)">
+  <rect width="1180" height="610" fill="#030712"/>
+  <circle cx="100" cy="100" r="270" fill="url(#g1)" filter="url(#blur)"><animateTransform attributeName="transform" type="translate" values="0 0;38 18;0 0" dur="10s" repeatCount="indefinite"/></circle>
+  <circle cx="1060" cy="520" r="300" fill="url(#g2)" filter="url(#blur)"><animateTransform attributeName="transform" type="translate" values="0 0;-35 -22;0 0" dur="12s" repeatCount="indefinite"/></circle>
+  <rect x="24" y="24" width="1132" height="562" rx="26" fill="#0F172A" fill-opacity=".78" stroke="#FFFFFF" stroke-opacity=".08"/>
+  <rect x="25" y="25" width="1130" height="560" rx="25" fill="none" stroke="url(#accent)" stroke-opacity=".32"><animate attributeName="stroke-opacity" values=".18;.6;.18" dur="4s" repeatCount="indefinite"/></rect>
+
+  <rect x="48" y="55" width="430" height="500" rx="22" fill="#0F172A" fill-opacity=".76" stroke="#FFFFFF" stroke-opacity=".09"/>
+  <circle cx="74" cy="80" r="5" fill="#EF4444"/><circle cx="92" cy="80" r="5" fill="#F59E0B"/><circle cx="110" cy="80" r="5" fill="#10B981"/>
+  <text x="134" y="84" class="muted" font-size="12">~/shreyas/dev-mode</text>
+  <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="5s" repeatCount="indefinite"/>
+    
+        <text x="60" y="146" class="ascii" opacity="0">             .------.             
+          <animate attributeName="opacity" values="0;1" dur=".22s" begin="0.25s" fill="freeze"/>
+        </text>
+        <text x="60" y="173" class="ascii" opacity="0">          .-&#x27;        &#x27;-.          
+          <animate attributeName="opacity" values="0;1" dur=".22s" begin="0.37s" fill="freeze"/>
+        </text>
+        <text x="60" y="200" class="ascii" opacity="0">         /   _      _   \         
+          <animate attributeName="opacity" values="0;1" dur=".22s" begin="0.49s" fill="freeze"/>
+        </text>
+        <text x="60" y="227" class="ascii" opacity="0">        |   (_)    (_)   |        
+          <animate attributeName="opacity" values="0;1" dur=".22s" begin="0.61s" fill="freeze"/>
+        </text>
+        <text x="60" y="254" class="ascii" opacity="0">        |       /\       |        
+          <animate attributeName="opacity" values="0;1" dur=".22s" begin="0.73s" fill="freeze"/>
+        </text>
+        <text x="60" y="281" class="ascii" opacity="0">        |      /  \      |        
+          <animate attributeName="opacity" values="0;1" dur=".22s" begin="0.85s" fill="freeze"/>
+        </text>
+        <text x="60" y="308" class="ascii" opacity="0">         \    &#x27;----&#x27;    /         
+          <animate attributeName="opacity" values="0;1" dur=".22s" begin="0.97s" fill="freeze"/>
+        </text>
+        <text x="60" y="335" class="ascii" opacity="0">          &#x27;._        _.&#x27;          
+          <animate attributeName="opacity" values="0;1" dur=".22s" begin="1.0899999999999999s" fill="freeze"/>
+        </text>
+        <text x="60" y="362" class="ascii" opacity="0">        .---&#x27;--------&#x27;---.        
+          <animate attributeName="opacity" values="0;1" dur=".22s" begin="1.21s" fill="freeze"/>
+        </text>
+        <text x="60" y="389" class="ascii" opacity="0">       /  &gt;_  BUILD MODE  \       
+          <animate attributeName="opacity" values="0;1" dur=".22s" begin="1.33s" fill="freeze"/>
+        </text>
+        <text x="60" y="416" class="ascii" opacity="0">      |   { code + ideas } |      
+          <animate attributeName="opacity" values="0;1" dur=".22s" begin="1.45s" fill="freeze"/>
+        </text>
+        <text x="60" y="443" class="ascii" opacity="0">       \__________________/       
+          <animate attributeName="opacity" values="0;1" dur=".22s" begin="1.5699999999999998s" fill="freeze"/>
+        </text>
+  </g>
+  <text x="72" y="489" class="muted" font-size="13">$ whoami</text>
+  <text x="72" y="517" class="ui" font-size="15" font-weight="700">poojarishreyas</text>
+  <rect x="219" y="503" width="8" height="17" fill="#22D3EE"><animate attributeName="opacity" values="1;0;1" dur=".8s" repeatCount="indefinite"/></rect>
+  <rect x="50" y="102" width="426" height="2.5" fill="url(#accent)" opacity=".25"><animate attributeName="y" values="102;535;102" dur="6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.55;0" dur="6s" repeatCount="indefinite"/></rect>
+
+  <rect x="500" y="55" width="632" height="500" rx="22" fill="#0F172A" fill-opacity=".76" stroke="#FFFFFF" stroke-opacity=".09"/>
+  <circle cx="526" cy="80" r="5" fill="#EF4444"/><circle cx="544" cy="80" r="5" fill="#F59E0B"/><circle cx="562" cy="80" r="5" fill="#10B981"/>
+  <text x="585" y="84" class="muted" font-size="12">profile.sh — zsh</text>
+
+  <text x="535" y="132" class="muted" font-size="17" opacity="0">Hi 👋<animate attributeName="opacity" values="0;1" dur=".3s" begin=".3s" fill="freeze"/></text>
+  <text x="535" y="178" class="ui" font-size="35" font-weight="750" opacity="0">I'm <tspan fill="url(#accent)">Shreyas Poojari</tspan><animate attributeName="opacity" values="0;1" dur=".4s" begin=".65s" fill="freeze"/></text>
+  <text x="535" y="221" class="muted" font-size="18">&gt;</text>
+  
+        <g opacity="0">
+          <text x="552" y="221" class="ui" font-size="18">Full Stack Developer</text>
+          <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.08;.82;1" dur="1.4s" begin="1.5s" fill="freeze"/>
+        </g>
+        <g opacity="0">
+          <text x="552" y="221" class="ui" font-size="18">Backend Systems Builder</text>
+          <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.08;.82;1" dur="1.6s" begin="3.1s" fill="freeze"/>
+        </g>
+        <g opacity="0">
+          <text x="552" y="221" class="ui" font-size="18">AI Enthusiast</text>
+          <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.08;.82;1" dur="1.0999999999999996s" begin="4.9s" fill="freeze"/>
+        </g>
+        <g opacity="0">
+          <text x="552" y="221" class="ui" font-size="18">Open Source Contributor</text>
+          <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.08;.82;1" dur="1.5999999999999996s" begin="6.2s" fill="freeze"/>
+        </g>
+  <rect x="807" y="204" width="8" height="21" fill="#22D3EE"><animate attributeName="opacity" values="1;0;1" dur=".8s" repeatCount="indefinite"/></rect>
+
+  <g class="muted" font-size="14">
+    <text x="535" y="273" opacity="0">⌖  Bengaluru, India<animate attributeName="opacity" values="0;1" dur=".3s" begin="1.9s" fill="freeze"/></text>
+    <text x="535" y="305" opacity="0">◈  B.E. Information Science &amp; Engineering · 2027<animate attributeName="opacity" values="0;1" dur=".3s" begin="2.1s" fill="freeze"/></text>
+    <text x="535" y="337" opacity="0">◎  BMS Institute of Technology and Management<animate attributeName="opacity" values="0;1" dur=".3s" begin="2.3s" fill="freeze"/></text>
+    <text x="535" y="369" opacity="0">⚡ Scalable systems · Full-stack products · Applied AI<animate attributeName="opacity" values="0;1" dur=".3s" begin="2.5s" fill="freeze"/></text>
+    <text x="535" y="401" opacity="0">✉  shreyaspoojari6@gmail.com<animate attributeName="opacity" values="0;1" dur=".3s" begin="2.7s" fill="freeze"/></text>
+  </g>
+  <text x="535" y="433" class="ui" font-size="12" font-weight="700" letter-spacing="1.6">CORE STACK</text>
+  
+        <g class="pill" opacity="0">
+          <rect x="535" y="447" width="60" height="31" rx="15.5" fill="url(#pill)" fill-opacity=".11" stroke="url(#accent)" stroke-opacity=".62"/>
+          <text x="565.0" y="467.5" text-anchor="middle" class="pillText">Go</text>
+          <animate attributeName="opacity" values="0;1" dur=".25s" begin="2.8s" fill="freeze"/>
+        </g>
+        <g class="pill" opacity="0">
+          <rect x="605" y="447" width="68" height="31" rx="15.5" fill="url(#pill)" fill-opacity=".11" stroke="url(#accent)" stroke-opacity=".62"/>
+          <text x="639.0" y="467.5" text-anchor="middle" class="pillText">Java</text>
+          <animate attributeName="opacity" values="0;1" dur=".25s" begin="2.9s" fill="freeze"/>
+        </g>
+        <g class="pill" opacity="0">
+          <rect x="683" y="447" width="74" height="31" rx="15.5" fill="url(#pill)" fill-opacity=".11" stroke="url(#accent)" stroke-opacity=".62"/>
+          <text x="720.0" y="467.5" text-anchor="middle" class="pillText">React</text>
+          <animate attributeName="opacity" values="0;1" dur=".25s" begin="3.0s" fill="freeze"/>
+        </g>
+        <g class="pill" opacity="0">
+          <rect x="767" y="447" width="88" height="31" rx="15.5" fill="url(#pill)" fill-opacity=".11" stroke="url(#accent)" stroke-opacity=".62"/>
+          <text x="811.0" y="467.5" text-anchor="middle" class="pillText">Node.js</text>
+          <animate attributeName="opacity" values="0;1" dur=".25s" begin="3.0999999999999996s" fill="freeze"/>
+        </g>
+        <g class="pill" opacity="0">
+          <rect x="865" y="447" width="112" height="31" rx="15.5" fill="url(#pill)" fill-opacity=".11" stroke="url(#accent)" stroke-opacity=".62"/>
+          <text x="921.0" y="467.5" text-anchor="middle" class="pillText">PostgreSQL</text>
+          <animate attributeName="opacity" values="0;1" dur=".25s" begin="3.1999999999999997s" fill="freeze"/>
+        </g>
+        <g class="pill" opacity="0">
+          <rect x="535" y="489" width="72" height="31" rx="15.5" fill="url(#pill)" fill-opacity=".11" stroke="url(#accent)" stroke-opacity=".62"/>
+          <text x="571.0" y="509.5" text-anchor="middle" class="pillText">Redis</text>
+          <animate attributeName="opacity" values="0;1" dur=".25s" begin="3.3s" fill="freeze"/>
+        </g>
+        <g class="pill" opacity="0">
+          <rect x="617" y="489" width="124" height="31" rx="15.5" fill="url(#pill)" fill-opacity=".11" stroke="url(#accent)" stroke-opacity=".62"/>
+          <text x="679.0" y="509.5" text-anchor="middle" class="pillText">Elasticsearch</text>
+          <animate attributeName="opacity" values="0;1" dur=".25s" begin="3.4s" fill="freeze"/>
+        </g>
+        <g class="pill" opacity="0">
+          <rect x="751" y="489" width="82" height="31" rx="15.5" fill="url(#pill)" fill-opacity=".11" stroke="url(#accent)" stroke-opacity=".62"/>
+          <text x="792.0" y="509.5" text-anchor="middle" class="pillText">Docker</text>
+          <animate attributeName="opacity" values="0;1" dur=".25s" begin="3.5s" fill="freeze"/>
+        </g>
+        <g class="pill" opacity="0">
+          <rect x="843" y="489" width="82" height="31" rx="15.5" fill="url(#pill)" fill-opacity=".11" stroke="url(#accent)" stroke-opacity=".62"/>
+          <text x="884.0" y="509.5" text-anchor="middle" class="pillText">Python</text>
+          <animate attributeName="opacity" values="0;1" dur=".25s" begin="3.5999999999999996s" fill="freeze"/>
+        </g>
+  <text x="535" y="540" class="muted" font-size="12">github.com/poojarishreyas</text>
+  <circle cx="1094" cy="536" r="4" fill="#10B981"><animate attributeName="r" values="3;6;3" dur="1.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;.3;1" dur="1.8s" repeatCount="indefinite"/></circle>
+
+  <rect x="-300" y="24" width="230" height="562" fill="url(#glass)" opacity=".22" transform="skewX(-18)"><animate attributeName="x" values="-300;1450" dur="7s" repeatCount="indefinite"/></rect>
+  <g fill="#22D3EE" opacity=".55">
+    <circle cx="440" cy="520" r="1.3"><animate attributeName="cy" values="520;470;520" dur="4s" repeatCount="indefinite"/></circle>
+    <circle cx="1090" cy="160" r="1.4"><animate attributeName="cy" values="160;120;160" dur="4.5s" repeatCount="indefinite"/></circle>
+    <circle cx="930" cy="530" r="1"><animate attributeName="cy" values="530;490;530" dur="3.8s" repeatCount="indefinite"/></circle>
+  </g>
+</g>
+</svg>
